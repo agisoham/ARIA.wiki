@@ -9,7 +9,7 @@ The canonical documentation is version-controlled in the repo's
 
 - **[Methodology](https://github.com/agisoham/ARIA/blob/master/docs/methodology.md)** — the LLM Council & two-layer screening (the interesting part).
 - **[Philosophy](https://github.com/agisoham/ARIA/blob/master/docs/philosophy.md)** — goals, the Dual Barbell, survive-don't-predict.
-- **[Roadmap](https://github.com/agisoham/ARIA/blob/master/docs/roadmap.md)** — the gated phases and their exit gates.
+- **[Roadmap](https://github.com/agisoham/ARIA/blob/master/docs/roadmap.md)** — the gated phases and their exit gates (incl. the Phase-3 grounded Q&A layer, "ARIA Chat").
 - **[Decision log](https://github.com/agisoham/ARIA/blob/master/docs/decisions.md)** — every council verdict, dated.
 - **[Concepts & methods](https://github.com/agisoham/ARIA/blob/master/docs/concepts.md)** — the quant/ML/systems methods, built vs planned.
 - **[Safe agentic development](https://github.com/agisoham/ARIA/blob/master/docs/agentic-safety.md)** — how an AI coding agent builds this without ever touching real money.
