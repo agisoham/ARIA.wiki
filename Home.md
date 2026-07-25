@@ -17,3 +17,4 @@ The canonical documentation is version-controlled in the repo's
 **How ARIA differs from the typical "AI trading bot":** LLMs *debate the design*; they never place trades. Paper-first, no leverage, nothing goes live until a strategy is proven honestly (deflated Sharpe). See the [README](https://github.com/agisoham/ARIA#how-aria-differs-from-the-typical-ai-trading-bot).
 
 **Status:** Phase 0 complete → entering **Phase 1** (validating strategy edge on free platforms before building anything custom).
+Live progress: the [**ARIA Roadmap board**](https://github.com/users/agisoham/projects/3) — what's built, in progress, next, and deliberately deferred.
